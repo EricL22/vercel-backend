@@ -4,6 +4,6 @@
   "type": "module",
   "dependencies": {
     "@google/genai": "^2.23.0",
-    "sql.js": "^1.17.0"
+    "@vercel/blob": "^2.9.0"
   }
 }
