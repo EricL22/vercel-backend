@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
-    "@google/genai": "^2.23.0",
-    "@vercel/blob": "^2.9.0"
+    "@google/genai": "^2.23.0"
   }
 }
